@@ -1,0 +1,6 @@
+{
+  "name": "Bilibili Comment Scraper Pro",
+  "description": "A professional tool for crawling Bilibili video comments with recursive sub-comment support, CSV export, and rate-limiting features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
